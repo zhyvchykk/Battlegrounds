@@ -1,0 +1,30 @@
+{
+  "name": "esl-pro",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/zhyvchykk/Battlegrounds#readme",
+  "bugs": {
+    "url": "https://github.com/zhyvchykk/Battlegrounds/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zhyvchykk/Battlegrounds.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "postcss-pxtorem": "^6.1.0",
+    "sass": "^1.97.1",
+    "sass-embedded": "^1.97.1",
+    "vite": "^7.3.0",
+    "vite-plugin-imagemin": "^0.6.1"
+  },
+  "dependencies": {
+    "swiper": "^12.0.3"
+  }
+}

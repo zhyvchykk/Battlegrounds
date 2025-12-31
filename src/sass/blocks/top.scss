@@ -1,0 +1,28 @@
+@use "/src/sass/base/variables.scss" as *;
+
+.start {
+    background: url(../../img/background/shutter-start.jpg) center center / cover no-repeat;
+
+    &__social {
+        display: flex;
+        justify-content: space-between;
+        padding-top: 13px;
+        padding-bottom: 30px;
+        border-bottom: 1px solid rgba(243, 169, 23, 1);
+        min-height: 94px;
+        width: 740px;
+
+        &-media {
+            display: flex;
+            flex-direction: column;
+            color: $shutter;
+
+            ul {
+
+                li {
+                    list-style-type: none;
+                }
+            }
+        }
+    }
+}
