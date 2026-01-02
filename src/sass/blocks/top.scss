@@ -2,27 +2,123 @@
 
 .start {
     background: url(../../img/background/shutter-start.jpg) center center / cover no-repeat;
+    padding-top: 13px;
+    padding-bottom: 30px;
+
+    &__wrapper {
+        display: flex;
+        flex-direction: column;
+    }
 
     &__social {
         display: flex;
         justify-content: space-between;
-        padding-top: 13px;
-        padding-bottom: 30px;
         border-bottom: 1px solid rgba(243, 169, 23, 1);
         min-height: 94px;
-        width: 740px;
+        width: 50%;
+
+        &-img {
+            width: 88px;
+            height: 64px;
+        }
 
         &-media {
+            margin-top: 17px;
             display: flex;
-            flex-direction: column;
-            color: $shutter;
+            flex-direction: row;
+            column-gap: 30px;
+            padding: 0;
+            padding-right: 5px;
+            list-style-type: none;
 
-            ul {
+            a {
+                display: block;
+                color: $shutter;
+                text-decoration: none;
+                font-size: 24px;
 
-                li {
-                    list-style-type: none;
+                span:before {
+                    margin: 0;
                 }
             }
         }
+    }
+
+    &__league {
+        display: block;
+        width: 703px;
+        margin-top: 160px;
+        padding-bottom: 105px;
+
+        &-img {
+            top: 0;
+            left: 0;
+            width: 190px;
+            height: 60px;
+        }
+
+        &-name {
+            font-size: 60px;
+            font-weight: 700;
+            line-height: 73px;
+            letter-spacing: 0%;
+            margin-top: 35px;
+        }
+
+        &-text {
+            color: lightgrey;
+            margin-top: 25px;
+            font-size: 18px;
+            font-weight: 400;
+            line-height: 22px;
+            letter-spacing: 1%;
+        }
+    }
+
+    &__buttons {
+        display: flex;
+        gap: 35px;
+
+        &-button {
+            width: 246px;
+            height: 50px;
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 20px;
+            letter-spacing: 1%;
+            color: $shutter;
+            background: transparent;
+            text-transform: uppercase;
+            border: 2px solid rgba(243, 169, 23, 1);
+
+            &:active {
+                color: $back;
+                background: rgba(243, 169, 23, 1);
+            }
+        }
+    }
+
+    &__ellipses {
+        width: 81px;
+        height: 15px;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        margin: 0 auto;
+        margin-top: 153px;
+        padding: 0;
+
+        &-ellip {
+            width: 15px;
+            height: 15px;
+            background: $shutter;
+            border-radius: 100%;
+
+            &:first-child {
+                background: rgba(243, 169, 23, 1);
+            }
+        }
+
     }
 }

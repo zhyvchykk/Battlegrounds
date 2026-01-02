@@ -1,0 +1,10 @@
+@use "/src/sass/base/variables.scss" as *;
+
+h1 {
+    color: $shutter;
+    font-size: 60px;
+    font-weight: 700;
+    line-height: 73px;
+    letter-spacing: 0%;
+    text-align: left;
+}
