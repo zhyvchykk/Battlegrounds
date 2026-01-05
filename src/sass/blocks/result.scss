@@ -3,7 +3,7 @@
 
 .game {
     background: $back;
-    padding: 140px 0 152px 0;
+    padding: 140px 0 292px 0;
 
     &__wrapper {
         margin-top: 40px;
@@ -29,6 +29,10 @@
         &:active {
             background: rgba(243, 169, 23, 1);
         }
+    }
+
+    &__buttons .game__buttons-tab_active {
+        background: rgba(243, 169, 23, 1);
     }
 
     &__slider {
@@ -96,7 +100,6 @@
 
                 &-howmuch {
                     font-size: 14px;
-                    letter-spacing: 2%;
                     text-transform: uppercase;
                     width: 58px;
                     height: 30px;
@@ -107,7 +110,7 @@
 
             &-when {
                 @include result-flex;
-                margin-top: 15px;
+                margin-top: 25px;
 
                 &-text {
                     color: rgba(117, 124, 132, 1);
@@ -120,17 +123,47 @@
                     height: 15px;
                 }
             }
+
+            &-group {
+                @include result-flex;
+                color: $shutter;
+                font-weight: 700;
+                margin-top: 15px;
+
+                &-liter {
+                    display: flex;
+                    flex-direction: column;
+                    font-size: 20px;
+
+                    &-which:nth-child(2) {
+                        margin-top: 10px;
+                    }
+                }
+
+                &-match {
+                    display: flex;
+                    width: 98px;
+                    height: 30px;
+                    justify-content: center;
+                    align-items: center;
+                    text-transform: uppercase;
+                    font-size: 14px;
+                    padding: 5px 10px;
+                    border: 1px solid rgba(243, 169, 23, 1);
+                    margin-top: 18px;
+                }
+            }
         }
     }
 
     &__useslide {
-        display: flex;
-        justify-content: center;
-        margin: 0 auto;
-        margin-top: 55px;
+        position: absolute;
+        right: 35.5%;
+        bottom: -25%;
+        z-index: 20;
 
         button:first-child {
-            margin-right: 180px;
+            margin-right: 250px;
         }
     }
 
@@ -147,14 +180,14 @@
         border: 2px solid rgba(243, 169, 23, 1);
         border-radius: 100%;
         font-size: 30px;
-
-        .icon-right,
-        .icon-left {
-            z-index: -1;
-        }
+        position: relative;
+        z-index: 30;
     }
 
     .swiper-pagination {
+        display: flex;
+        justify-content: center;
+        gap: 18px;
         bottom: 30px;
     }
 
