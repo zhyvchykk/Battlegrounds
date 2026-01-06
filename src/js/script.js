@@ -1,5 +1,5 @@
 import Swiper from 'swiper';
-import { Navigation, Pagination } from 'swiper/modules';
+import { Navigation, Pagination, EffectFade, Mousewheel } from 'swiper/modules';
 
 import "swiper/css";
 import "swiper/css/navigation";
@@ -34,10 +34,14 @@ try {
             prevEl = wrapper.querySelector('.icon-left');
         }
 
+        const isMobile = window.matchMedia('(max-width: 767px)').matches;
+
         const swiper = new Swiper(swiperEl, {
-            modules: [Navigation, Pagination],
+            modules: [Navigation, Pagination, Mousewheel],
+            direction: isMobile ? 'vertical' : 'horizontal',
+            mousewheel: isMobile ? { forceToAxis: true, releaseOnEdges: true } : false,
             slidesPerView: 1,
-            spaceBetween: 20,
+            spaceBetween: isMobile ? 0 : 20,
             observer: true,
             observeParents: true,
             pagination: {
@@ -49,6 +53,11 @@ try {
                 prevEl: prevEl,
             },
             breakpoints: {
+                320: {
+                    slidesPerView: 1,
+                    spaceBetween: 20,
+                },
+
                 1200: {
                     slidesPerView: 4,
                     spaceBetween: 39,
@@ -62,6 +71,34 @@ try {
 
         swiperInstances.push(swiper);
     });
+
+    // Ensure Swiper instances switch to vertical + mousewheel on small screens
+    const mq = window.matchMedia('(max-width: 767px)');
+    function applySwiperDirection(isMobile) {
+        swiperInstances.forEach((sw) => {
+            const targetDir = isMobile ? 'vertical' : 'horizontal';
+            if (sw.params.direction !== targetDir) {
+                try { sw.changeDirection(targetDir); } catch (e) { }
+            }
+
+            if (isMobile) {
+                try { sw.mousewheel && sw.mousewheel.enable(); } catch (e) { }
+                sw.params.mousewheel = { forceToAxis: true, releaseOnEdges: true };
+            } else {
+                try { sw.mousewheel && sw.mousewheel.disable(); } catch (e) { }
+                sw.params.mousewheel = false;
+            }
+
+            try { sw.update(); } catch (e) { }
+        });
+    }
+
+    applySwiperDirection(mq.matches);
+    if (mq.addEventListener) {
+        mq.addEventListener('change', (ev) => applySwiperDirection(ev.matches));
+    } else if (mq.addListener) {
+        mq.addListener((ev) => applySwiperDirection(ev.matches));
+    }
 
     // Initial visibility: show first slider, hide others
     sliderContainers.forEach((c, i) => (c.style.display = i === 0 ? 'flex' : 'none'));
@@ -85,4 +122,57 @@ try {
             });
         });
     });
+
+    // Start section background swiper (full-section background) with robust pagination
+    const startBgContainer = document.querySelector('.start__bg');
+    const startBgEl = startBgContainer ? startBgContainer.querySelector('.start__bg-swiper') : null;
+    if (startBgEl && startBgContainer) {
+        // find or create the pagination element (keeps using .swiper-pagination styles in top.scss)
+        let paginationEl = startBgContainer.querySelector('.swiper-pagination');
+        if (!paginationEl) {
+            paginationEl = document.createElement('div');
+            paginationEl.className = 'swiper-pagination';
+            startBgContainer.appendChild(paginationEl);
+        }
+
+        // Render bullets with a data attribute and handle clicks manually to avoid
+        // loop/index mismatches that can occur with duplicated slides.
+        const startBgSwiper = new Swiper(startBgEl, {
+            modules: [EffectFade, Pagination],
+            loop: true,
+            effect: 'fade',
+            pagination: {
+                el: paginationEl,
+                clickable: false, // manual delegation below
+                renderBullet: function (index, className) {
+                    return '<span class="' + className + '" data-swiper-index="' + index + '"></span>';
+                },
+            },
+            slidesPerView: 1,
+            observer: true,
+            observeParents: true,
+            fadeEffect: { crossFade: true },
+        });
+
+        // Keep a delegated click to ensure looped indices navigate correctly,
+        // and restart autoplay if a user interacts.
+        paginationEl.addEventListener('click', (ev) => {
+            const bullet = ev.target.closest('.' + startBgSwiper.params.pagination.bulletClass);
+            if (!bullet) return;
+            const idx = parseInt(bullet.getAttribute('data-swiper-index'), 10);
+            if (!Number.isNaN(idx)) {
+                startBgSwiper.slideToLoop(idx);
+                try { startBgSwiper.autoplay && startBgSwiper.autoplay.start(); } catch (e) { }
+            }
+        });
+
+        startBgSwiper.on('slideChange', () => {
+            console.log('[startBg] slideChange -> realIndex:', startBgSwiper.realIndex, 'activeIndex:', startBgSwiper.activeIndex);
+        });
+
+        // No autoplay: keep manual pagination click handling and slide change logging
+        document.addEventListener('visibilitychange', () => {
+            console.log('[startBg] visibilitychange ->', document.visibilityState);
+        });
+    }
 } catch (e) { }

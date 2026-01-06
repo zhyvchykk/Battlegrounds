@@ -8,28 +8,556 @@
     <meta name="author" content="VLADDICK" />
     <title>Battlegrounds</title>
     <link rel="icon" type="image/x-icon" href="/assets/favicon-B2b9hqf2.ico" />
-  <script type="module" crossorigin src="/assets/index-BsX3nngx.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-Bf4ZiQHK.css">
+  <script type="module" crossorigin src="/assets/index-B-NYbIgy.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-DY4YpSja.css">
 </head>
 
 <body>
     <section class="start">
-        <div class="container">
-            <div class="start__social">
-                <div class="start__social-imgstar">
-                    <img src="data:image/png;base64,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" alt="star">
+        <div class="start__bg">
+            <div class="swiper start__bg-swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide start__bg-slide"><img src="/assets/shutter-start-zDgEz-Ty.jpg"
+                            alt="bg-1"></div>
+                    <div class="swiper-slide start__bg-slide"><img src="/assets/shutter-end-DYF5Tv5J.jpg" alt="bg-2">
+                    </div>
+                    <div class="swiper-slide start__bg-slide"><img src="/assets/shutter-start-zDgEz-Ty.jpg"
+                            alt="bg-3"></div>
                 </div>
-                <div class="start__social-media">
-                    <ul>
-                        <li><span class="icon-twitter"></span></li>
-                        <li><span class="icon-twitch"></span></li>
-                        <li><span class="icon-facebook"></span></li>
-                        <li><span class="icon-vkontakte"></span></li>
+            </div>
+            <div class="start__pagination swiper-pagination"></div>
+        </div>
+        <div class="container">
+            <div class="start__wrapper">
+                <div class="start__social">
+                    <img src="data:image/png;base64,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" alt="star" class="start__social-img">
+                    <ul class="start__social-media">
+                        <li><a href="#"><span class="icon-twitter"></span></a></li>
+                        <li><a href="#"><span class="icon-twitch"></span></a></li>
+                        <li><a href="#"><span class="icon-facebook"></a></span></li>
+                        <li><a href="#"><span class="icon-vkontakte"></a></span></li>
                     </ul>
+                </div>
+
+                <div class="start__league">
+                    <img src="/assets/battleground-rB1qA_2B.png" alt="battleground" class="start__league-img">
+                    <h1 class="start__league-name">ESL Pro League CSGO</h1>
+                    <div class="start__league-text">League CS:GO is the new online league in Counter-Strike:
+                        Global Offensive, <br /> with $100,000 total prize pool. 16 teams from Europe and the CIS will
+                        take <br />
+                        part in the League, with 4 teams going to League through open qualifiers.</div>
+                </div>
+
+                <div class="start__buttons">
+                    <button class="start__buttons-button">read announcment</button><button
+                        class="start__buttons-button">get
+                        tickets</button>
                 </div>
             </div>
         </div>
-    </section>
+    </section>
+
+    <section class="game">
+        <div class="container">
+            <div class="game__name">Расписание и результаты</div>
+            <div class="game__wrapper">
+                <div class="game__buttons">
+                    <button class="game__buttons-tab game__buttons-tab_active">Matches</button><button
+                        class="game__buttons-tab">Battles</button>
+                </div>
+                <div class="game__slider-container">
+                    <div class="swiper game__slider">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide game__slider-slide">
+                                <div class="game__slider-slide-time">
+                                    <div class="game__slider-slide-time-name">Asia Minor: Play-Off</div>
+                                    <div class="game__slider-slide-time-date">29 Oct<br /> <span>19:00</span> </div>
+                                </div>
+                                <div class="game__slider-slide-teams">
+                                    <img src="/assets/team-a-CXYmr8U6.png" alt="team-a"
+                                        class="game__slider-slide-teams-img">
+                                    <img src="/assets/team-noping-C5PVWmLj.png" alt="team-noping"
+                                        class="game__slider-slide-teams-img">
+                                </div>
+                                <div class="game__slider-slide-person">
+                                    <div class="game__slider-slide-person-who">Jenny Bell</div>
+                                    <div class="game__slider-slide-person-howmuch">3.22</div>
+                                </div>
+                                <div class="game__slider-slide-person">
+                                    <div class="game__slider-slide-person-who">Arlene Robertson</div>
+                                    <div class="game__slider-slide-person-howmuch">53.22</div>
+                                </div>
+                                <div class="game__slider-slide-when">
+                                    <div class="game__slider-slide-when-text">
+                                        Starts in: 5 hours 39 min | Bo 3
+                                    </div>
+                                    <div class="game__slider-slide-when-img">
+                                        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADoAAAAPCAYAAAC1DNw2AAAHIElEQVR4Ae3gAZAkSZIkSRKLqpm7R0REZmZmVlVVVVV3d3d3d/fMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMdHd3d3dXV1VVVVVmZkZGRIS7m5kKz0xmV3d1d3dPz8zMzMxMovj/AfEC+LMJYIclO3QsaIiCud/IkiPu5RQj0AM7TBwDggeaaJfg/Fv/8WuXgf66SWPhmWxLkjWFz9/9jLuBvac85WWmM4/9h8XNO6dvrovS80y2FaXksbIxHB6u9nLhU9M0FUnmAWzr2jNnLizgzh/7sR9rXIF4LgbxtfSc4z2B9wAeBVQeyBjxo6z4JHpuQnw84rWAEzyQMWJ/NG/7sB941Ctd2L30OZiO56PruvNbW5uf1G3UPzjcPfrmo6Pla9oWDySG49vHvm3KtnVwcPDuQOG5KGJ53enTH/UyL/mon/qxH/uxxhWI5+JvoeN23grxvcAcMQJHwMgVxlyi8KqsaHT8EPD6QCAOgRWQXNEwP/RBv8gn/8x9D/+m/f399wQq0lLmABBiy/YcYL6Yf3u/mH3b4aX932otN4FRaN94AiTp6IYbb3iTC+fOf95qWL+azXHsOWCklcxBP+set3l6523v+Id/uMCzIZ6LP5vTJL8EvDxg4KdpfDUd9wAwYQprHsedPJr3QXwNsMAcYT6Oxu8xY2LCTJg59+izWZ66/kF/vFyuXgbUtre3vuLGMzvfOQx0913c/dSDw8N3BspiY/7Nmxtbv3n+/Lkfs3HXdX/vovdbHy4vwYzjG3W8995n3PpKr/TaN47jen7bvXd/y/Jo9To24/FjW99x6poTX358Pt//vd/7vXOAeTbEAxjEZ/Mokj8DtoBzJK9JpTFyDfcLzMQT6Pl2zFsCE+Z7KXwSjUcBwTONMLz5n7zh4/7srx9/x3oYjgkNx0/ufE6O/oPM1rXMLzxaLl9eivH4ie1PwZy+ePHSpwKez2Z/XEv5rFLqWsp2bPP40x7/+L+4G9AbvuEbbvzxX/3Dr03j9CqSjq6//swHPuVxf/dDgAHznBAP4M+mkrwN5kcQAv6GxpsRfDbiLTECQDQm3oDK9wAviznEvDviIvB9wBwA0VryxFf7ndf40L//h6f8BfYcaBE6Ag0YpdsOiGPHj333IuqXHI7rr9rb239zgIhYSVoiWqCjhz3swe/0l3/yB38M8MhHvtzpu8/f/TuttcdGxO6xneNvcuetj/9jnj/EA/izmdP4HMQncsUvMfBudLwX4jWBNwN64ALBq5D8CvBg4ALmTUkawfsh3gS4BRjTfO/L/vKrffWdd9zxMbYLyFxmpT0bhuntwHVjY/7L29vbn3xp99JPLVfrhwHe3Fz8Ura8D+RS4+jGMzd9zl/91e+dBbjuwY9+8OH+3h+01m6I0N3Hj594rTue9vgn8/whHsAfzyYbfB/wNgCY72XJh7LFkpFXpfArwAJ4AuYdEL8FnAHOYV6Xwj9wno4T/CbmVYBVwsfeW/jejRUzOMZTLmyun3bx1dbfePasbrttf/PCwX3PGIZhR4rdG66/5lPvvvveL0j7ZEjtpV/sxR67XO4+/aEPfWi+2Iu9mD/7sz/bgAEe8diXfKW77r7v12xvh/SUG87c+CpPetJfnOP5QzyAv4xN9vg+xNsAYP6E5B3ouEjj3YFvBCD4LRofjvgdxBlgj+CDuMTPsMFpgt9APAK4BLwN8HbAu2EK4gu++7YHf81PXXjd7im3/90r3vr0234FKKE4d+LU8S+8cP7i59ne6Lt+/yGPfvDDX/zBDz5arVYCWK1O5Mu93A2rz/7sz86HPfrFP+Lue899CfZ81vd/+Q5v/Sav8q3f+q0jzx/iAfzZ9DQ+HPFlQAATcACsgW1gA0jMd1P4NJLfAB4LJLAG9oEK7AAVuBPzJogvw7w+wMrlA178Rx+Ru/vLrxiGYd5abgDa3t7+Vbv9+uHh0RfYdIDni/klQeOZJB0+4tEPfdU/+s3fvPOmhzzqey9e3H1nhI7tHPuxu57xpHflBUM8gD+bAK4j+VrMawOVBxIG9gjeg0v8Gdu8I/CpwDWAAGMEgGjArzDyUXT8HPAoYPrDs6c+5i1+avMjhmF4FEbGnvWz248f33mfYRwftXvx0lcZZgIQD+Su1kuv/kov85if+7mfW15708P/+PDw8JHAdO01pz7vqU/8+6/lBUM8F78DhYewQcej6DhJIu4XmInbqTxZn83kr2XGBc4w8WiCwgM1lnT8LXDExKtS6UnaF/7Do85+1xM2r2/TNEPYtGGrbv31bDZduGMc+2OTXmZsPokw9zNCeNHPjh73t3/2mwCPfqmXfcP1euojyrTY3P77v/+z372dFwzx/wPi/wf+EZcX6y7KbDVPAAAAAElFTkSuQmCC" alt="gg-bet">
+                                    </div>
+                                </div>
+                                <span class="game__slider-slide-label"><span class="icon-play-outline"
+                                        aria-hidden="true"></span><span class="game__slider-slide-label-text">Whatch
+                                        live</span></span>
+                            </div>
+
+                            <div class="swiper-slide game__slider-slide">
+                                <div class="game__slider-slide-time">
+                                    <div class="game__slider-slide-time-name">Asia Minor: Play-Off</div>
+                                    <div class="game__slider-slide-time-date">29 Oct<br /> <span>19:00</span> </div>
+                                </div>
+                                <div class="game__slider-slide-teams">
+                                    <img src="data:image/png;base64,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" alt="blue-people"
+                                        class="game__slider-slide-teams-img">
+                                    <img src="/assets/team-forze-BmI_Bo5t.png" alt="team-forze"
+                                        class="game__slider-slide-teams-img">
+                                </div>
+                                <div class="game__slider-slide-person">
+                                    <div class="game__slider-slide-person-who">Regina Watson</div>
+                                    <div class="game__slider-slide-person-howmuch">3.22</div>
+                                </div>
+                                <div class="game__slider-slide-person">
+                                    <div class="game__slider-slide-person-who">Kathryn Jones</div>
+                                    <div class="game__slider-slide-person-howmuch">53.22</div>
+                                </div>
+                                <div class="game__slider-slide-when">
+                                    <div class="game__slider-slide-when-text">
+                                        Starts in: 5 hours 39 min | Bo 3
+                                    </div>
+                                    <div class="game__slider-slide-when-img">
+                                        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADoAAAAPCAYAAAC1DNw2AAAHIElEQVR4Ae3gAZAkSZIkSRKLqpm7R0REZmZmVlVVVVV3d3d3d/fMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMdHd3d3dXV1VVVVVmZkZGRIS7m5kKz0xmV3d1d3dPz8zMzMxMovj/AfEC+LMJYIclO3QsaIiCud/IkiPu5RQj0AM7TBwDggeaaJfg/Fv/8WuXgf66SWPhmWxLkjWFz9/9jLuBvac85WWmM4/9h8XNO6dvrovS80y2FaXksbIxHB6u9nLhU9M0FUnmAWzr2jNnLizgzh/7sR9rXIF4LgbxtfSc4z2B9wAeBVQeyBjxo6z4JHpuQnw84rWAEzyQMWJ/NG/7sB941Ctd2L30OZiO56PruvNbW5uf1G3UPzjcPfrmo6Pla9oWDySG49vHvm3KtnVwcPDuQOG5KGJ53enTH/UyL/mon/qxH/uxxhWI5+JvoeN23grxvcAcMQJHwMgVxlyi8KqsaHT8EPD6QCAOgRWQXNEwP/RBv8gn/8x9D/+m/f399wQq0lLmABBiy/YcYL6Yf3u/mH3b4aX932otN4FRaN94AiTp6IYbb3iTC+fOf95qWL+azXHsOWCklcxBP+set3l6523v+Id/uMCzIZ6LP5vTJL8EvDxg4KdpfDUd9wAwYQprHsedPJr3QXwNsMAcYT6Oxu8xY2LCTJg59+izWZ66/kF/vFyuXgbUtre3vuLGMzvfOQx0913c/dSDw8N3BspiY/7Nmxtbv3n+/Lkfs3HXdX/vovdbHy4vwYzjG3W8995n3PpKr/TaN47jen7bvXd/y/Jo9To24/FjW99x6poTX358Pt//vd/7vXOAeTbEAxjEZ/Mokj8DtoBzJK9JpTFyDfcLzMQT6Pl2zFsCE+Z7KXwSjUcBwTONMLz5n7zh4/7srx9/x3oYjgkNx0/ufE6O/oPM1rXMLzxaLl9eivH4ie1PwZy+ePHSpwKez2Z/XEv5rFLqWsp2bPP40x7/+L+4G9AbvuEbbvzxX/3Dr03j9CqSjq6//swHPuVxf/dDgAHznBAP4M+mkrwN5kcQAv6GxpsRfDbiLTECQDQm3oDK9wAviznEvDviIvB9wBwA0VryxFf7ndf40L//h6f8BfYcaBE6Ag0YpdsOiGPHj333IuqXHI7rr9rb239zgIhYSVoiWqCjhz3swe/0l3/yB38M8MhHvtzpu8/f/TuttcdGxO6xneNvcuetj/9jnj/EA/izmdP4HMQncsUvMfBudLwX4jWBNwN64ALBq5D8CvBg4ALmTUkawfsh3gS4BRjTfO/L/vKrffWdd9zxMbYLyFxmpT0bhuntwHVjY/7L29vbn3xp99JPLVfrhwHe3Fz8Ura8D+RS4+jGMzd9zl/91e+dBbjuwY9+8OH+3h+01m6I0N3Hj594rTue9vgn8/whHsAfzyYbfB/wNgCY72XJh7LFkpFXpfArwAJ4AuYdEL8FnAHOYV6Xwj9wno4T/CbmVYBVwsfeW/jejRUzOMZTLmyun3bx1dbfePasbrttf/PCwX3PGIZhR4rdG66/5lPvvvveL0j7ZEjtpV/sxR67XO4+/aEPfWi+2Iu9mD/7sz/bgAEe8diXfKW77r7v12xvh/SUG87c+CpPetJfnOP5QzyAv4xN9vg+xNsAYP6E5B3ouEjj3YFvBCD4LRofjvgdxBlgj+CDuMTPsMFpgt9APAK4BLwN8HbAu2EK4gu++7YHf81PXXjd7im3/90r3vr0234FKKE4d+LU8S+8cP7i59ne6Lt+/yGPfvDDX/zBDz5arVYCWK1O5Mu93A2rz/7sz86HPfrFP+Lue899CfZ81vd/+Q5v/Sav8q3f+q0jzx/iAfzZ9DQ+HPFlQAATcACsgW1gA0jMd1P4NJLfAB4LJLAG9oEK7AAVuBPzJogvw7w+wMrlA178Rx+Ru/vLrxiGYd5abgDa3t7+Vbv9+uHh0RfYdIDni/klQeOZJB0+4tEPfdU/+s3fvPOmhzzqey9e3H1nhI7tHPuxu57xpHflBUM8gD+bAK4j+VrMawOVBxIG9gjeg0v8Gdu8I/CpwDWAAGMEgGjArzDyUXT8HPAoYPrDs6c+5i1+avMjhmF4FEbGnvWz248f33mfYRwftXvx0lcZZgIQD+Su1kuv/kov85if+7mfW15708P/+PDw8JHAdO01pz7vqU/8+6/lBUM8F78DhYewQcej6DhJIu4XmInbqTxZn83kr2XGBc4w8WiCwgM1lnT8LXDExKtS6UnaF/7Do85+1xM2r2/TNEPYtGGrbv31bDZduGMc+2OTXmZsPokw9zNCeNHPjh73t3/2mwCPfqmXfcP1euojyrTY3P77v/+z372dFwzx/wPi/wf+EZcX6y7KbDVPAAAAAElFTkSuQmCC" alt="gg-bet">
+                                    </div>
+                                </div>
+                                <span class="game__slider-slide-label"><span class="icon-play-outline"
+                                        aria-hidden="true"></span><span class="game__slider-slide-label-text">Whatch
+                                        live</span></span>
+                            </div>
+
+                            <div class="swiper-slide game__slider-slide">
+                                <div class="game__slider-slide-time">
+                                    <div class="game__slider-slide-time-name">Asia Minor: Play-Off</div>
+                                    <div class="game__slider-slide-time-date">29 Oct<br /> <span>19:00</span> </div>
+                                </div>
+                                <div class="game__slider-slide-teams">
+                                    <img src="/assets/team-boon-P9IT3OSJ.png" alt="team-boon"
+                                        class="game__slider-slide-teams-img">
+                                    <img src="data:image/png;base64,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" alt="team-star"
+                                        class="game__slider-slide-teams-img">
+                                </div>
+                                <div class="game__slider-slide-person">
+                                    <div class="game__slider-slide-person-who">Ricardo Hawkins</div>
+                                    <div class="game__slider-slide-person-howmuch">3.22</div>
+                                </div>
+                                <div class="game__slider-slide-person">
+                                    <div class="game__slider-slide-person-who">Bruce Simmons</div>
+                                    <div class="game__slider-slide-person-howmuch">53.22</div>
+                                </div>
+                                <div class="game__slider-slide-when">
+                                    <div class="game__slider-slide-when-text">
+                                        Starts in: 5 hours 39 min | Bo 3
+                                    </div>
+                                    <div class="game__slider-slide-when-img">
+                                        <img src="data:image/png;base64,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" alt="gg-bet">
+                                    </div>
+                                </div>
+                                <span class="game__slider-slide-label"><span class="icon-play-outline"
+                                        aria-hidden="true"></span><span class="game__slider-slide-label-text">Whatch
+                                        live</span></span>
+                            </div>
+
+                            <div class="swiper-slide game__slider-slide">
+                                <div class="game__slider-slide-time">
+                                    <div class="game__slider-slide-time-name">Asia Minor: Play-Off</div>
+                                    <div class="game__slider-slide-time-date">29 Oct<br /> <span>19:00</span> </div>
+                                </div>
+                                <div class="game__slider-slide-teams">
+                                    <img src="/assets/team-a-CXYmr8U6.png" alt="team-a"
+                                        class="game__slider-slide-teams-img">
+                                    <img src="/assets/team-noping-C5PVWmLj.png" alt="team-noping"
+                                        class="game__slider-slide-teams-img">
+                                </div>
+                                <div class="game__slider-slide-person">
+                                    <div class="game__slider-slide-person-who">Jenny Bell</div>
+                                    <div class="game__slider-slide-person-howmuch">3.22</div>
+                                </div>
+                                <div class="game__slider-slide-person">
+                                    <div class="game__slider-slide-person-who">Arlene Robertson</div>
+                                    <div class="game__slider-slide-person-howmuch">53.22</div>
+                                </div>
+                                <div class="game__slider-slide-when">
+                                    <div class="game__slider-slide-when-text">
+                                        Starts in: 5 hours 39 min | Bo 3
+                                    </div>
+                                    <div class="game__slider-slide-when-img">
+                                        <img src="data:image/png;base64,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" alt="gg-bet">
+                                    </div>
+                                </div>
+                                <span class="game__slider-slide-label"><span class="icon-play-outline"
+                                        aria-hidden="true"></span><span class="game__slider-slide-label-text">Whatch
+                                        live</span></span>
+                            </div>
+
+                            <div class="swiper-slide game__slider-slide">
+                                <div class="game__slider-slide-time">
+                                    <div class="game__slider-slide-time-name">Asia Minor: Play-Off</div>
+                                    <div class="game__slider-slide-time-date">29 Oct<br /> <span>19:00</span> </div>
+                                </div>
+                                <div class="game__slider-slide-teams">
+                                    <img src="data:image/png;base64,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" alt="blue-people"
+                                        class="game__slider-slide-teams-img">
+                                    <img src="/assets/team-forze-BmI_Bo5t.png" alt="team-forze"
+                                        class="game__slider-slide-teams-img">
+                                </div>
+                                <div class="game__slider-slide-person">
+                                    <div class="game__slider-slide-person-who">Regina Watson</div>
+                                    <div class="game__slider-slide-person-howmuch">3.22</div>
+                                </div>
+                                <div class="game__slider-slide-person">
+                                    <div class="game__slider-slide-person-who">Kathryn Jones</div>
+                                    <div class="game__slider-slide-person-howmuch">53.22</div>
+                                </div>
+                                <div class="game__slider-slide-when">
+                                    <div class="game__slider-slide-when-text">
+                                        Starts in: 5 hours 39 min | Bo 3
+                                    </div>
+                                    <div class="game__slider-slide-when-img">
+                                        <img src="data:image/png;base64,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" alt="gg-bet">
+                                    </div>
+                                </div>
+                                <span class="game__slider-slide-label"><span class="icon-play-outline"
+                                        aria-hidden="true"></span><span class="game__slider-slide-label-text">Whatch
+                                        live</span></span>
+                            </div>
+
+                            <div class="swiper-slide game__slider-slide">
+                                <div class="game__slider-slide-time">
+                                    <div class="game__slider-slide-time-name">Asia Minor: Play-Off</div>
+                                    <div class="game__slider-slide-time-date">29 Oct<br /> <span>19:00</span> </div>
+                                </div>
+                                <div class="game__slider-slide-teams">
+                                    <img src="/assets/team-boon-P9IT3OSJ.png" alt="team-boon"
+                                        class="game__slider-slide-teams-img">
+                                    <img src="data:image/png;base64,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" alt="team-star"
+                                        class="game__slider-slide-teams-img">
+                                </div>
+                                <div class="game__slider-slide-person">
+                                    <div class="game__slider-slide-person-who">Ricardo Hawkins</div>
+                                    <div class="game__slider-slide-person-howmuch">3.22</div>
+                                </div>
+                                <div class="game__slider-slide-person">
+                                    <div class="game__slider-slide-person-who">Bruce Simmons</div>
+                                    <div class="game__slider-slide-person-howmuch">53.22</div>
+                                </div>
+                                <div class="game__slider-slide-when">
+                                    <div class="game__slider-slide-when-text">
+                                        Starts in: 5 hours 39 min | Bo 3
+                                    </div>
+                                    <div class="game__slider-slide-when-img">
+                                        <img src="data:image/png;base64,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" alt="gg-bet">
+                                    </div>
+                                </div>
+                                <span class="game__slider-slide-label"><span class="icon-play-outline"
+                                        aria-hidden="true"></span><span class="game__slider-slide-label-text">Whatch
+                                        live</span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game__slider-container">
+                    <div class="swiper game__slider">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide game__slider-slide">
+                                <div class="game__slider-slide-time">
+                                    <div class="game__slider-slide-time-name">Group Stage</div>
+                                </div>
+                                <div class="game__slider-slide-teams">
+                                    <img src="data:image/png;base64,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" alt="just-p"
+                                        class="game__slider-slide-teams-img">
+                                </div>
+                                <div class="game__slider-slide-group">
+                                    <div class="game__slider-slide-group-liter">
+                                        <div class="game__slider-slide-group-liter-which">Group A</div>
+                                        <div class="game__slider-slide-group-liter-which">Group B</div>
+                                    </div>
+                                    <div class="game__slider-slide-group-match">match #1</div>
+                                </div>
+
+                                <div class="game__slider-slide-when">
+                                    <div class="game__slider-slide-when-text">
+                                        Map: Erangel
+                                    </div>
+                                </div>
+                                <span class="game__slider-slide-label"><span class="icon-play-outline"
+                                        aria-hidden="true"></span><span class="game__slider-slide-label-text">Whatch
+                                        live</span></span>
+                            </div>
+
+                            <div class="swiper-slide game__slider-slide">
+                                <div class="game__slider-slide-time">
+                                    <div class="game__slider-slide-time-name">Group Stage</div>
+                                </div>
+                                <div class="game__slider-slide-teams">
+                                    <img src="data:image/png;base64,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" alt="just-p"
+                                        class="game__slider-slide-teams-img">
+                                </div>
+                                <div class="game__slider-slide-group">
+                                    <div class="game__slider-slide-group-liter">
+                                        <div class="game__slider-slide-group-liter-which">Group A</div>
+                                        <div class="game__slider-slide-group-liter-which">Group B</div>
+                                    </div>
+                                    <div class="game__slider-slide-group-match">match #2</div>
+                                </div>
+
+                                <div class="game__slider-slide-when">
+                                    <div class="game__slider-slide-when-text">
+                                        Map: Erangel
+                                    </div>
+                                </div>
+                                <span class="game__slider-slide-label"><span class="icon-play-outline"
+                                        aria-hidden="true"></span><span class="game__slider-slide-label-text">Whatch
+                                        live</span></span>
+                            </div>
+
+                            <div class="swiper-slide game__slider-slide">
+                                <div class="game__slider-slide-time">
+                                    <div class="game__slider-slide-time-name">Group Stage</div>
+                                </div>
+                                <div class="game__slider-slide-teams">
+                                    <img src="data:image/png;base64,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" alt="just-p"
+                                        class="game__slider-slide-teams-img">
+                                </div>
+                                <div class="game__slider-slide-group">
+                                    <div class="game__slider-slide-group-liter">
+                                        <div class="game__slider-slide-group-liter-which">Group A</div>
+                                        <div class="game__slider-slide-group-liter-which">Group B</div>
+                                    </div>
+                                    <div class="game__slider-slide-group-match">match #3</div>
+                                </div>
+
+                                <div class="game__slider-slide-when">
+                                    <div class="game__slider-slide-when-text">
+                                        Map: Erangel
+                                    </div>
+                                </div>
+                                <span class="game__slider-slide-label"><span class="icon-play-outline"
+                                        aria-hidden="true"></span><span class="game__slider-slide-label-text">Whatch
+                                        live</span></span>
+                            </div>
+
+                            <div class="swiper-slide game__slider-slide">
+                                <div class="game__slider-slide-time">
+                                    <div class="game__slider-slide-time-name">Group Stage</div>
+                                </div>
+                                <div class="game__slider-slide-teams">
+                                    <img src="data:image/png;base64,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" alt="just-p"
+                                        class="game__slider-slide-teams-img">
+                                </div>
+                                <div class="game__slider-slide-group">
+                                    <div class="game__slider-slide-group-liter">
+                                        <div class="game__slider-slide-group-liter-which">Group A</div>
+                                        <div class="game__slider-slide-group-liter-which">Group B</div>
+                                    </div>
+                                    <div class="game__slider-slide-group-match">match #4</div>
+                                </div>
+
+                                <div class="game__slider-slide-when">
+                                    <div class="game__slider-slide-when-text">
+                                        Map: Erangel
+                                    </div>
+                                </div>
+                                <span class="game__slider-slide-label"><span class="icon-play-outline"
+                                        aria-hidden="true"></span><span class="game__slider-slide-label-text">Whatch
+                                        live</span></span>
+                            </div>
+
+                            <div class="swiper-slide game__slider-slide">
+                                <div class="game__slider-slide-time">
+                                    <div class="game__slider-slide-time-name">Group Stage</div>
+                                </div>
+                                <div class="game__slider-slide-teams">
+                                    <img src="data:image/png;base64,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" alt="just-p"
+                                        class="game__slider-slide-teams-img">
+                                </div>
+                                <div class="game__slider-slide-group">
+                                    <div class="game__slider-slide-group-liter">
+                                        <div class="game__slider-slide-group-liter-which">Group A</div>
+                                        <div class="game__slider-slide-group-liter-which">Group B</div>
+                                    </div>
+                                    <div class="game__slider-slide-group-match">match #5</div>
+                                </div>
+
+                                <div class="game__slider-slide-when">
+                                    <div class="game__slider-slide-when-text">
+                                        Map: Erangel
+                                    </div>
+                                </div>
+                                <span class="game__slider-slide-label"><span class="icon-play-outline"
+                                        aria-hidden="true"></span><span class="game__slider-slide-label-text">Whatch
+                                        live</span></span>
+                            </div>
+
+                            <div class="swiper-slide game__slider-slide">
+                                <div class="game__slider-slide-time">
+                                    <div class="game__slider-slide-time-name">Group Stage</div>
+                                </div>
+                                <div class="game__slider-slide-teams">
+                                    <img src="data:image/png;base64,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" alt="just-p"
+                                        class="game__slider-slide-teams-img">
+                                </div>
+                                <div class="game__slider-slide-group">
+                                    <div class="game__slider-slide-group-liter">
+                                        <div class="game__slider-slide-group-liter-which">Group A</div>
+                                        <div class="game__slider-slide-group-liter-which">Group B</div>
+                                    </div>
+                                    <div class="game__slider-slide-group-match">match #6</div>
+                                </div>
+
+                                <div class="game__slider-slide-when">
+                                    <div class="game__slider-slide-when-text">
+                                        Map: Erangel
+                                    </div>
+                                </div>
+                                <span class="game__slider-slide-label"><span class="icon-play-outline"
+                                        aria-hidden="true"></span><span class="game__slider-slide-label-text">Whatch
+                                        live</span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="how">
+        <div class="container">
+            <div class="how__wrapper">
+                <div class="how__info">
+                    <h2 class="how__info-name">Этапы проведения</h2>
+                    <div class="how__info-text">The path to every Major begins with the open qualifiers for the <br />
+                        regional
+                        Minor
+                        Championships, spanning Europe, CIS, Americas, <br /> and Asia. <span>Here is</span> the
+                        schedule of
+                        every
+                        qualifying
+                        stage
+                        of <br /> StarLadder Major.</div>
+                </div>
+                <div class="how__when">
+                    <div class="how__when-date">
+                        <div class="how__when-date-content">
+                            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAABQBAMAAAB8P++eAAAAAXNSR0IB2cksfwAAABtQTFRFAAAA////////////////////////////////600+wgAAAAl0Uk5TAP9/v0CO+p/fqQCq8gAAAX5JREFUeJztlcFShDAMhqFU97oBH4CyF4+w4wPA6AN48uzFu7NP4IwvbqFQEpq0OHrR2f/W9iP5W9I0y/6nThDozHFFyAEcGdBwYBVymuMA+gBU3wDrPXO7wKfG6sSD53Gt3rjjQOzUH+D7FvQr7TTM6RDpQM/dg3JqD8Y3g8A+djx6AYs02C5gHQMVAtsE6FZ0AiwQeIyBua8hgLsYaCt6HndjIcsgQDmPhzG2CKoVnLYtgvl6xfT4jQgatNDZ3BKo8FW0JksJHFaLrpwaHrzQ8uti9ViimSIGksI38p0pydT07ccWPDB5FHe5bMQq8KMZMOd6j6shqrVusLqwGZrNTpyGII/abtmpCEzmfGvWQSM2zD9wJum8Ylu4M0ksGT6za/fI5SP3932IdUkFv5mYgnImdScHdCEdOXFSwOVRano9+oOqF0H6KomJl+SzHmIceosTXJY1Oznr8x7gs09zwlN5Ba/gr4Ev+M68ydwNED2L4C0FX38ecbfHv64vgzVCvi/tfWIAAAAASUVORK5CYII=" alt="trophy" class="how__when-date-content-trophy">
+                            <div class="how__when-date-content-text">
+                                <div class="how__when-date-content-text-name">
+                                    <span>Registration</span>
+                                </div>
+                                <div class="how__when-date-content-text-when">
+                                    29 sep, 19:00 - 20 nov, 10:00
+                                </div>
+                            </div>
+                        </div>
+                        <div class="how__when-date-content-line"></div>
+                        <div class="how__when-date-content">
+                            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAABQBAMAAAB8P++eAAAAAXNSR0IB2cksfwAAAA9QTFRFAAAA////////////////j0LeaAAAAAV0Uk5TAP+/f0AMF53EAAACKUlEQVR4nM2WXWKDIAzHKXKAYnsA6XYAnTuAdr3/mYYRQhKC9WEP46UW/vyS8BFiTGrBq603sv29UNd5rwj7R9WimUXoOu/HarKxqlB2xea8H0TXpHgDId4rF2+6UIQdLV814Spsu6DGAoB+4R6qlmEf8oh7PbddUS3DAvl+fiW6FwZom2B4RKHqoWHD8PXZ0iVkEvYHOmN+irBpd28Oha1A/r1wPCm0/UlhKOfrUGjJTT0UbgdqOCG09PIfCSMwIDIJnSKMwFuHyCKsDgVcoSkjk01FaOGiIFITdgXIhPBLr24YEMhMS6EFhgBuE6UQlkQCURjwTsMlroDmkr5KxoL0/JDAmIBu6fdegPkWE2Cck4V98XCDCmD8vjIX4GTZGmhyYsqJej8FoQKavCMOd2jrsBWwI8Jh9xVgHxJYzmHywWFSY8AYQ34H8kKuObsyIK5OWR9H8lvRpfBo2BnJga6kbXyfdqQA0rSIcwDJgSQW4sWGnMUjXWIBUPny4rGiT5ClV1gAOzovDucjuUrgyi5poOmDv6fURZi24CcDimeX/HUceBHpoWyTWZhQVgZr41Xq5PtsfVU8ZKAAKBWOUdagLh6ahpS5qmW9z2qlRqcg9dolVF5a1R3oXmiHq6cikoW46sC9Chmbf2mbqHEXmtUVMHBsOiqGpnK8n74N3M3576xrVmHJuJ933XE1BIr5+aYKy25CazvIlUcOUuVbXlJ+nNEZ86XF8QtM1VfrL88+awAAAABJRU5ErkJggg==" alt="check" class="how__when-date-content-img">
+                            <div class="how__when-date-content-text">
+                                <div class="how__when-date-content-text-name">
+                                    Check-in
+                                </div>
+                                <div class="how__when-date-content-text-when">
+                                    29 sep, 19:00 - 20 nov, 10:00
+                                </div>
+                            </div>
+                        </div>
+                        <div class="how__when-date-content-line"></div>
+                        <div class="how__when-date-content">
+                            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAABQBAMAAAB8P++eAAAAAXNSR0IB2cksfwAAAA9QTFRFAAAA////////////////j0LeaAAAAAV0Uk5TAP9/QL/oZM41AAAB3klEQVR4nO2WQZaDIAxAETzAYDmA0h5AqwcYWu9/pglBkRgRN30zi8nCp/EDIQkJQiwyaZBWJFI70FixE+k5bVKV02wsSIVa3W8aFTTfDDTzTMZLr3H6i4Gg6Sh4Azv/CqjGcRwC+B6jPAN4g9c4FAVBIghuzlSuDJpeRFefgmhpp421tgvgy0Z5BLCBV4exDRac7lr62ErdBPc0fiQBm2Uhnx8RrHNJgeAAM+AK0UdpDJI0S8Cw43cKYirjcgQU4xYCsdcQ8Ez+wQvgJfkMCJWjJO633fN5ULJynAErVuoyYLecqCK4O7VZUK6HuQRWa3kogVDSmJGHoNZPZuQRCNlEy18OHOC726+yBxWUWd/9/Mbne58FlxLer1nfZEC1/Y5D8qCxfh/q4U5AP89mF7Sf3NLetK3k1mkg97tOp0wnZKDU8WMimcEcHqdUmsSbgXK9bNQ01XgIl04Ff0gCcbBevip6jeHgerB2B4yDQ7TxVgblHFvp2WZaCZ2+L4LQmH3mmJHe547A0HwNPTYcRMri8xRUoVzXJBlzYCtCT2/PQIj1HV+mwoyiW++0U8E9GfkMqK6AHYLmCtj7YPRFEOPkeG3nJjb4LPVXp9fL4ZV2LdiF9UgWx9gS94Lt/gBBL3haHpgY0QAAAABJRU5ErkJggg==" alt="calendar" class="how__when-date-content-img">
+                            <div class="how__when-date-content-text">
+                                <div class="how__when-date-content-text-name">
+                                    Scheduling:
+                                </div>
+                                <div class="how__when-date-content-text-when">
+                                    29 sep, 19:00 - 20 nov, 10:00
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="how__when-areyou">
+                        <ul>
+                            <li><span class="icon-ok"></span></li>
+                        </ul>
+                        <div class="how__when-areyou-text">Вы зарегистрированы</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__wrapper">
+                <div class="footer__table">
+                    <table>
+                        <caption>Зарегистрировано: 24 <br /> <span>Осталось: 15мин
+                                30сек</span></caption>
+                        <tr class="footer__table-name">
+                            <th>#</th>
+                            <th>Team</th>
+                        </tr>
+                        <tr>
+                            <td class="footer__table-number">352</td>
+                            <td class="footer__table-who"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAASCAYAAABB7B6eAAABDklEQVR4Ae3gAZAkSZIkSRKLqpm7R0REZmZmVlVVVVV3d3d3d/fMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMdHd3d3dXV1VVVVVmZkZGRIS7m5kKz0xmV3d1d3dPz8zMzMxMoni3XzP/eRDv9mvmPw/i3X7N/OdBvNuvmf88iHf7NfOfB/Fuv2b+8yDe7dfMfx7Eu/2a+c+DeLdfM/95kP8B858H+R8w/3mQ/wHznwf5HzD/eZD/AfOfB/kfMP95kP8B858H+R8w/3mQ/wHzn4d/BGS/LDvhYaUVAAAAAElFTkSuQmCC" alt="flag">Dianne Russel
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="footer__table-number">2</td>
+                            <td class="footer__table-who"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAASCAYAAABB7B6eAAABDklEQVR4Ae3gAZAkSZIkSRKLqpm7R0REZmZmVlVVVVV3d3d3d/fMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMdHd3d3dXV1VVVVVmZkZGRIS7m5kKz0xmV3d1d3dPz8zMzMxMoni3XzP/eRDv9mvmPw/i3X7N/OdBvNuvmf88iHf7NfOfB/Fuv2b+8yDe7dfMfx7Eu/2a+c+DeLdfM/95kP8B858H+R8w/3mQ/wHznwf5HzD/eZD/AfOfB/kfMP95kP8B858H+R8w/3mQ/wHzn4d/BGS/LDvhYaUVAAAAAElFTkSuQmCC" alt="flag">Dianne Russel
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="footer__table-number">3</td>
+                            <td class="footer__table-who"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAASCAYAAABB7B6eAAABDklEQVR4Ae3gAZAkSZIkSRKLqpm7R0REZmZmVlVVVVV3d3d3d/fMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMdHd3d3dXV1VVVVVmZkZGRIS7m5kKz0xmV3d1d3dPz8zMzMxMoni3XzP/eRDv9mvmPw/i3X7N/OdBvNuvmf88iHf7NfOfB/Fuv2b+8yDe7dfMfx7Eu/2a+c+DeLdfM/95kP8B858H+R8w/3mQ/wHznwf5HzD/eZD/AfOfB/kfMP95kP8B858H+R8w/3mQ/wHzn4d/BGS/LDvhYaUVAAAAAElFTkSuQmCC" alt="flag">Dianne Russel
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="footer__table-number">45</td>
+                            <td class="footer__table-who"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAASCAYAAABB7B6eAAABDklEQVR4Ae3gAZAkSZIkSRKLqpm7R0REZmZmVlVVVVV3d3d3d/fMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMdHd3d3dXV1VVVVVmZkZGRIS7m5kKz0xmV3d1d3dPz8zMzMxMoni3XzP/eRDv9mvmPw/i3X7N/OdBvNuvmf88iHf7NfOfB/Fuv2b+8yDe7dfMfx7Eu/2a+c+DeLdfM/95kP8B858H+R8w/3mQ/wHznwf5HzD/eZD/AfOfB/kfMP95kP8B858H+R8w/3mQ/wHzn4d/BGS/LDvhYaUVAAAAAElFTkSuQmCC" alt="flag">Dianne Russel
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="footer__table-number">65</td>
+                            <td class="footer__table-who"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAASCAYAAABB7B6eAAABDklEQVR4Ae3gAZAkSZIkSRKLqpm7R0REZmZmVlVVVVV3d3d3d/fMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMdHd3d3dXV1VVVVVmZkZGRIS7m5kKz0xmV3d1d3dPz8zMzMxMoni3XzP/eRDv9mvmPw/i3X7N/OdBvNuvmf88iHf7NfOfB/Fuv2b+8yDe7dfMfx7Eu/2a+c+DeLdfM/95kP8B858H+R8w/3mQ/wHznwf5HzD/eZD/AfOfB/kfMP95kP8B858H+R8w/3mQ/wHzn4d/BGS/LDvhYaUVAAAAAElFTkSuQmCC" alt="flag">Dianne Russel
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="footer__table-number">43</td>
+                            <td class="footer__table-who"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAASCAYAAABB7B6eAAABDklEQVR4Ae3gAZAkSZIkSRKLqpm7R0REZmZmVlVVVVV3d3d3d/fMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMdHd3d3dXV1VVVVVmZkZGRIS7m5kKz0xmV3d1d3dPz8zMzMxMoni3XzP/eRDv9mvmPw/i3X7N/OdBvNuvmf88iHf7NfOfB/Fuv2b+8yDe7dfMfx7Eu/2a+c+DeLdfM/95kP8B858H+R8w/3mQ/wHznwf5HzD/eZD/AfOfB/kfMP95kP8B858H+R8w/3mQ/wHzn4d/BGS/LDvhYaUVAAAAAElFTkSuQmCC" alt="flag">Dianne Russel
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="footer__table-number">67</td>
+                            <td class="footer__table-who"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAASCAYAAABB7B6eAAABDklEQVR4Ae3gAZAkSZIkSRKLqpm7R0REZmZmVlVVVVV3d3d3d/fMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMdHd3d3dXV1VVVVVmZkZGRIS7m5kKz0xmV3d1d3dPz8zMzMxMoni3XzP/eRDv9mvmPw/i3X7N/OdBvNuvmf88iHf7NfOfB/Fuv2b+8yDe7dfMfx7Eu/2a+c+DeLdfM/95kP8B858H+R8w/3mQ/wHznwf5HzD/eZD/AfOfB/kfMP95kP8B858H+R8w/3mQ/wHzn4d/BGS/LDvhYaUVAAAAAElFTkSuQmCC" alt="flag">Dianne Russel
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="footer__table-number">1</td>
+                            <td class="footer__table-who"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAASCAYAAABB7B6eAAABDklEQVR4Ae3gAZAkSZIkSRKLqpm7R0REZmZmVlVVVVV3d3d3d/fMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMdHd3d3dXV1VVVVVmZkZGRIS7m5kKz0xmV3d1d3dPz8zMzMxMoni3XzP/eRDv9mvmPw/i3X7N/OdBvNuvmf88iHf7NfOfB/Fuv2b+8yDe7dfMfx7Eu/2a+c+DeLdfM/95kP8B858H+R8w/3mQ/wHznwf5HzD/eZD/AfOfB/kfMP95kP8B858H+R8w/3mQ/wHzn4d/BGS/LDvhYaUVAAAAAElFTkSuQmCC" alt="flag">Dianne Russel
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="footer__table-number">78</td>
+                            <td class="footer__table-who"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAASCAYAAABB7B6eAAABDklEQVR4Ae3gAZAkSZIkSRKLqpm7R0REZmZmVlVVVVV3d3d3d/fMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMdHd3d3dXV1VVVVVmZkZGRIS7m5kKz0xmV3d1d3dPz8zMzMxMoni3XzP/eRDv9mvmPw/i3X7N/OdBvNuvmf88iHf7NfOfB/Fuv2b+8yDe7dfMfx7Eu/2a+c+DeLdfM/95kP8B858H+R8w/3mQ/wHznwf5HzD/eZD/AfOfB/kfMP95kP8B858H+R8w/3mQ/wHzn4d/BGS/LDvhYaUVAAAAAElFTkSuQmCC" alt="flag">Dianne Russel
+                            </td>
+                        </tr>
+                    </table>
+                    <div class="footer__table-links">
+                        <span>support</span>
+                        <span>rules</span>
+                        <span>faq</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
 </body>
 
 </html>

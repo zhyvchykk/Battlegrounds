@@ -1,13 +1,23 @@
 @use "/src/sass/base/variables.scss" as *;
 
+@media screen and (max-width: 767px) {
+    .start {
+        display: none;
+    }
+}
+
 .start {
-    background: url(../../img/background/shutter-start.jpg) center center / cover no-repeat;
+    position: relative;
+    overflow: hidden;
+    background: none;
     padding-top: 13px;
-    padding-bottom: 30px;
+    padding-bottom: 197px;
 
     &__wrapper {
         display: flex;
         flex-direction: column;
+        position: relative;
+        z-index: 1;
     }
 
     &__social {
@@ -41,6 +51,50 @@
                     margin: 0;
                 }
             }
+        }
+    }
+
+    &__bg {
+        position: absolute;
+        inset: 0;
+        z-index: 0;
+
+        .swiper {
+            width: 100%;
+            height: 100%;
+        }
+
+        .start__bg-slide {
+            width: 100%;
+            height: 100%;
+
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                display: block;
+            }
+        }
+
+        .swiper-pagination {
+            position: absolute;
+            z-index: 2;
+            display: flex;
+            justify-content: center;
+            padding-bottom: 30px;
+            gap: 18px;
+        }
+
+        .swiper-pagination-bullet {
+            width: 15px;
+            height: 15px;
+            background: $shutter;
+            opacity: 1;
+            border-radius: 100%;
+        }
+
+        .swiper-pagination-bullet-active {
+            background: rgba(243, 169, 23, 1);
         }
     }
 
@@ -90,35 +144,12 @@
             background: transparent;
             text-transform: uppercase;
             border: 2px solid rgba(243, 169, 23, 1);
+            cursor: pointer;
 
             &:active {
                 color: $back;
                 background: rgba(243, 169, 23, 1);
             }
         }
-    }
-
-    &__ellipses {
-        width: 81px;
-        height: 15px;
-        display: flex;
-        flex-direction: row;
-        justify-content: space-between;
-        align-items: center;
-        margin: 0 auto;
-        margin-top: 153px;
-        padding: 0;
-
-        &-ellip {
-            width: 15px;
-            height: 15px;
-            background: $shutter;
-            border-radius: 100%;
-
-            &:first-child {
-                background: rgba(243, 169, 23, 1);
-            }
-        }
-
     }
 }

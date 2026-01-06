@@ -10,12 +10,14 @@
         border-top: 2px solid rgba(243, 169, 23, 1);
     }
 
+
     &__name {
         color: $shutter;
         font-size: 32px;
         font-weight: 700;
         line-height: 45px;
     }
+
 
     &__buttons button {
         color: $shutter;
@@ -25,6 +27,7 @@
         color: $shutter;
         font-size: 18px;
         font-weight: 700;
+        cursor: pointer;
 
         &:active {
             background: rgba(243, 169, 23, 1);
@@ -35,8 +38,10 @@
         background: rgba(243, 169, 23, 1);
     }
 
+
     &__slider {
         margin-top: 90px;
+        padding: 15px;
 
         &-slide {
             display: flex;
@@ -44,6 +49,74 @@
             padding: 30px 35px;
             border-radius: 10px;
             background: rgba(41, 42, 47, 1);
+            position: relative;
+            overflow: hidden;
+            transition: box-shadow .2s ease-in-out, transform .18s ease-in-out;
+            cursor: pointer;
+
+            // Hover overlay that covers the whole slide
+            &::before {
+                content: "";
+                position: absolute;
+                inset: 0;
+                border-radius: 10px;
+                background: rgba(7, 7, 7, 0.76);
+                opacity: 0;
+                z-index: 20;
+                pointer-events: none;
+            }
+
+            &:hover::before {
+                opacity: 1;
+            }
+
+            &:hover {
+                /* focused bottom shadow + subtle side shadows */
+                box-shadow: 0 18px 34px rgba(243, 169, 23, 0.28),
+                    -8px 12px 20px rgba(243, 169, 23, 0.10),
+                    8px 12px 20px rgba(243, 169, 23, 0.10);
+                transform: translateY(-2px);
+            }
+
+            // Centered watch-live label/button (visual only)
+            .game__slider-slide-label {
+                position: absolute;
+                left: 50%;
+                top: 50%;
+                transform: translate(-50%, -50%);
+                z-index: 30;
+                display: inline-flex;
+                align-items: center;
+                gap: .4em;
+                color: $shutter;
+                text-transform: uppercase;
+                padding: 10px 20px;
+                font-size: 14px;
+                font-weight: 400;
+                line-height: 20px;
+                letter-spacing: 1%;
+                background: rgba(243, 169, 23, 1);
+                pointer-events: none;
+                opacity: 0;
+                transition: opacity 0.18s ease-in-out, transform 0.18s ease-in-out;
+                font-family: inherit;
+            }
+
+            &:hover .game__slider-slide-label {
+                opacity: 1;
+                transform: translate(-50%, -50%) scale(1);
+            }
+
+            .game__slider-slide-label .icon-play-outline {
+                /* ensure the icon pseudo-element uses the icon font */
+                display: inline-block;
+                line-height: 1;
+                font-family: fontello;
+                font-size: 16px;
+                padding: 0;
+                -webkit-font-smoothing: antialiased;
+                -moz-osx-font-smoothing: grayscale;
+            }
 
             &-time {
                 @include result-flex;
@@ -180,6 +253,7 @@
         border: 2px solid rgba(243, 169, 23, 1);
         border-radius: 100%;
         font-size: 30px;
+        cursor: pointer;
         position: relative;
         z-index: 30;
     }
@@ -202,5 +276,73 @@
 
     .swiper-pagination-bullet-active {
         background: rgba(243, 169, 23, 1);
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .game {
+        padding: 48px 0 144px 0;
+    }
+
+    .game__wrapper {
+        border: none;
+    }
+
+    .game__name {
+        text-align: center;
+        font-size: 24px;
+    }
+
+    .game__buttons {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .game__slider {
+        margin-top: 48px;
+        padding: 15px 0;
+    }
+
+    .game__slider-slide {
+        padding: 25px 23px;
+    }
+
+    .game__slider-slide-time {
+        padding-bottom: 0;
+    }
+
+    .game__slider-slide-teams {
+        margin-top: 19px;
+    }
+
+    .game__slider-slide-teams-img {
+        width: 35px;
+        height: 35px;
+    }
+
+    .game__slider-when {
+        margin-top: 12px;
+    }
+
+    .game__slider-when-text {
+        font-size: 10px;
+    }
+
+    .game__slider-nav {
+        display: none;
+    }
+
+    .swiper,
+    .swiper-wrapper,
+    .swiper .swiper-slide {
+        width: 100%;
+        height: 300px;
+    }
+
+    .game .swiper-pagination {
+        top: -60px;
+        right: -45px;
     }
 }

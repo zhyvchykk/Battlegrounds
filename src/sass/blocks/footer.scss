@@ -1,0 +1,91 @@
+@use "/src/sass/base/variables.scss" as *;
+@use "/src/sass/base/mixin.scss" as *;
+
+@media screen and (max-width: 767px) {
+    .footer {
+        display: none;
+    }
+}
+
+.footer {
+    background: url(../../img/background/shutter-end.jpg) center center / cover no-repeat;
+    padding: 505px 0 90px 0;
+
+    &__wrapper {
+        display: flex;
+        justify-content: flex-end;
+        color: $shutter;
+    }
+
+    &__table {
+        table {
+            border: 1px solid rgba(243, 169, 23, 1);
+            border-collapse: collapse;
+            border-spacing: 0;
+        }
+
+        caption {
+            text-align: center;
+            font-size: 32px;
+            font-weight: 700;
+            line-height: 45px;
+
+            span {
+                font-size: 25px;
+            }
+        }
+
+        th {
+            color: $back;
+            background: rgba(243, 169, 23, 1);
+            padding: 10px;
+        }
+
+        th:nth-child(2) {
+            text-align: left;
+        }
+
+        td {
+            background: rgba(41, 42, 47, 1);
+            border: 1px solid rgba(243, 169, 23, 1);
+        }
+
+        &-name {
+            font-size: 20px;
+            font-weight: 500;
+            line-height: 35px;
+        }
+
+        &-number {
+            text-align: center;
+            padding: 10px;
+        }
+
+        &-who {
+            display: flex;
+            flex-direction: row;
+            width: 580px;
+            gap: 10px;
+            padding: 10px 10px 10px 20px;
+        }
+
+        &-links {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            gap: 126px;
+            margin-top: 56px;
+
+            span {
+                font-size: 20px;
+                font-weight: 700;
+                line-height: 35px;
+                text-align: center;
+                text-transform: uppercase;
+                background: transparent;
+                border: none;
+                cursor: pointer;
+            }
+        }
+    }
+}
