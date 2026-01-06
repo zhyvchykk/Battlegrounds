@@ -43,6 +43,12 @@ html {
     padding: 0 10px;
 }
 
+@media screen and (max-width: 767px) {
+    body {
+        background: $back;
+    }
+}
+
 @media screen and (min-width: 768px) {
     .container {
         max-width: 720px;
